@@ -7,5 +7,6 @@
 </head>
 <body>
     <h1>Hello word</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque soluta voluptates sunt ipsa consequuntur cupiditate fugiat quod minima quasi, labore odit eum repellat debitis nemo! Laborum dolor quas facilis pariatur!</p>
 </body>
 </html>
